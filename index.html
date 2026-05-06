@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Month of Forever — Our Love Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════ LOADING SCREEN ══════════ -->
+  <div id="loader">
+    <div class="loader-heart">
+      <div class="loader-heart-inner"></div>
+    </div>
+    <p class="loader-text">Opening our story…</p>
+  </div>
+
+  <!-- ══════════ CUSTOM CURSOR ══════════ -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- ══════════ AUDIO CONTROLS ══════════ -->
+  <button id="music-toggle" aria-label="Toggle music">
+    <span id="music-icon">♪</span>
+    <span id="music-label">Play Music</span>
+  </button>
+  <audio id="bg-music" loop>
+    <!-- Replace src with your romantic instrumental audio file -->
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ══════════════════════════════════════
+       SECTION 1 — CINEMATIC HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <div id="particles-js"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating hearts layer -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Shooting stars -->
+    <div class="shooting-stars" id="shootingStars"></div>
+
+    <div class="hero-content">
+      <div class="hero-date-badge" data-aos="fade-down" data-aos-delay="200">
+        <span>6 April — 6 May</span>
+      </div>
+
+      <div class="hero-heart-pulse">
+        <div class="pulse-ring r1"></div>
+        <div class="pulse-ring r2"></div>
+        <div class="pulse-ring r3"></div>
+        <div class="heart-center">♥</div>
+      </div>
+
+      <div class="hero-names" data-aos="fade-up" data-aos-delay="400">
+        <span class="name-his">Soham</span>
+        <span class="name-ampersand">∞</span>
+        <span class="name-hers">Vaishnavi</span>
+      </div>
+
+      <div class="hero-quote" id="heroQuote">
+        <!-- Filled by JS letter-by-letter -->
+      </div>
+
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="800">
+        One Month Engaged · Forever Ahead
+      </p>
+
+      <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="1000">
+        <span>Scroll to discover</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 2 — OUR STORY TIMELINE
+  ══════════════════════════════════════ -->
+  <section id="timeline">
+    <div class="section-header" data-aos="fade-up">
+      <p class="section-eyebrow">Chapter One</p>
+      <h2 class="section-title">Our Story Begins</h2>
+      <p class="section-subtitle">Every great love has a beginning. Ours is the most beautiful.</p>
+    </div>
+
+    <div class="timeline-track">
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="0">
+        <div class="timeline-node">
+          <div class="node-glow"></div>
+          <span class="node-icon">💬</span>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-tag">The Beginning</span>
+          <h3>First Words</h3>
+          <p>A simple hello that changed everything. Little did we know that conversation would rewrite the rest of our lives.</p>
+          <div class="surprise-msg">
+            <span class="unlock-hint">✦ Hover to feel it ✦</span>
+            <p class="surprise-text">"My favorite notification — forever."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reverse" data-aos="fade-left" data-aos-delay="100">
+        <div class="timeline-node">
+          <div class="node-glow"></div>
+          <span class="node-icon">🌸</span>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-tag">The First Time</span>
+          <h3>First Meeting</h3>
+          <p>The world paused for a breath when I first saw you. Time, space, everything — irrelevant. Only you existed.</p>
+          <div class="surprise-msg">
+            <span class="unlock-hint">✦ Hover to feel it ✦</span>
+            <p class="surprise-text">"You became my safest place."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+        <div class="timeline-node special">
+          <div class="node-glow golden"></div>
+          <span class="node-icon">💍</span>
+        </div>
+        <div class="timeline-card golden-card">
+          <span class="timeline-tag golden-tag">6 April · The Day</span>
+          <h3>Engagement Day</h3>
+          <p>I asked, my heart thundering. You said yes, and suddenly the future became the most beautiful word I've ever known.</p>
+          <div class="surprise-msg">
+            <span class="unlock-hint">✦ Hover to feel it ✦</span>
+            <p class="surprise-text">"Every version of my future has you in it."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reverse" data-aos="fade-left" data-aos-delay="300">
+        <div class="timeline-node">
+          <div class="node-glow"></div>
+          <span class="node-icon">🌙</span>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-tag">One Month Later</span>
+          <h3>Today · 6 May</h3>
+          <p>Thirty days of mornings with you. Thirty nights of knowing you are mine. And somehow it still feels like a beautiful dream.</p>
+          <div class="surprise-msg">
+            <span class="unlock-hint">✦ Hover to feel it ✦</span>
+            <p class="surprise-text">"You turned ordinary days into magic."</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 3 — MEMORY FRAMES
+  ══════════════════════════════════════ -->
+  <section id="memories">
+    <div class="section-header" data-aos="fade-up">
+      <p class="section-eyebrow">Chapter Two</p>
+      <h2 class="section-title">Fragments of Us</h2>
+      <p class="section-subtitle">Every moment we shared is a treasure I'll keep forever.</p>
+    </div>
+
+    <div class="memory-grid">
+
+      <div class="memory-frame" data-aos="zoom-in" data-aos-delay="0">
+        <div class="frame-inner">
+          <div class="frame-img frame-img-1">
+            <div class="frame-placeholder">
+              <span class="frame-emoji">🌹</span>
+              <span>Our First Day</span>
+            </div>
+          </div>
+          <div class="frame-note">
+            <p>"Every love story is beautiful, but ours is my favourite."</p>
+          </div>
+        </div>
+        <div class="sparkle-trail"></div>
+      </div>
+
+      <div class="memory-frame tall" data-aos="zoom-in" data-aos-delay="100">
+        <div class="frame-inner">
+          <div class="frame-img frame-img-2">
+            <div class="frame-placeholder">
+              <span class="frame-emoji">💍</span>
+              <span>The Proposal</span>
+            </div>
+          </div>
+          <div class="frame-note">
+            <p>"You said yes — and the universe sighed with joy."</p>
+          </div>
+        </div>
+        <div class="sparkle-trail"></div>
+      </div>
+
+      <div class="memory-frame" data-aos="zoom-in" data-aos-delay="200">
+        <div class="frame-inner">
+          <div class="frame-img frame-img-3">
+            <div class="frame-placeholder">
+              <span class="frame-emoji">✨</span>
+              <span>Small Moments</span>
+            </div>
+          </div>
+          <div class="frame-note">
+            <p>"In your laughter I found my home."</p>
+          </div>
+        </div>
+        <div class="sparkle-trail"></div>
+      </div>
+
+      <div class="memory-frame wide" data-aos="zoom-in" data-aos-delay="300">
+        <div class="frame-inner">
+          <div class="frame-img frame-img-4">
+            <div class="frame-placeholder">
+              <span class="frame-emoji">🌙</span>
+              <span>Our Nights</span>
+            </div>
+          </div>
+          <div class="frame-note">
+            <p>"Midnight feels softer when it's shared with you."</p>
+          </div>
+        </div>
+        <div class="sparkle-trail"></div>
+      </div>
+
+      <div class="memory-frame" data-aos="zoom-in" data-aos-delay="400">
+        <div class="frame-inner">
+          <div class="frame-img frame-img-5">
+            <div class="frame-placeholder">
+              <span class="frame-emoji">🌸</span>
+              <span>Simple Days</span>
+            </div>
+          </div>
+          <div class="frame-note">
+            <p>"The ordinary with you is extraordinary."</p>
+          </div>
+        </div>
+        <div class="sparkle-trail"></div>
+      </div>
+
+    </div>
+
+    <p class="memory-note" data-aos="fade-up" data-aos-delay="500">
+      Replace the placeholders above with your actual photos by editing <code>style.css</code> — see comments inside.
+    </p>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 4 — LOVE METER
+  ══════════════════════════════════════ -->
+  <section id="love-meter">
+    <div class="meter-bg"></div>
+
+    <div class="meter-content" data-aos="fade-up">
+      <p class="section-eyebrow">Chapter Three</p>
+      <h2 class="section-title">Love Level</h2>
+
+      <div class="heartbeat-line">
+        <svg viewBox="0 0 400 80" class="ecg-svg" preserveAspectRatio="none">
+          <polyline class="ecg-line" points="0,40 60,40 80,10 100,70 120,40 180,40 200,5 220,75 240,40 300,40 320,15 340,65 360,40 400,40"/>
+        </svg>
+      </div>
+
+      <div class="meter-display">
+        <div class="meter-bar-wrap">
+          <div class="meter-bar" id="meterBar"></div>
+          <div class="meter-shine"></div>
+        </div>
+        <div class="meter-label">
+          Love Level: <span id="meterPercent">0</span>%
+        </div>
+        <p class="meter-caption">∞ — Forever Loading…</p>
+      </div>
+
+      <div class="infinity-wrap">
+        <div class="infinity-symbol">∞</div>
+        <p class="infinity-label">Our love knows no limit</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 5 — HIDDEN SURPRISES
+  ══════════════════════════════════════ -->
+  <section id="surprises">
+    <div class="section-header" data-aos="fade-up">
+      <p class="section-eyebrow">Chapter Four</p>
+      <h2 class="section-title">Secrets of My Heart</h2>
+      <p class="section-subtitle">Hover each card to unlock what I feel.</p>
+    </div>
+
+    <div class="surprise-grid">
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="secret-front">
+          <span class="secret-icon">🔮</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"You are the calm in my chaos."</p>
+        </div>
+      </div>
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="secret-front">
+          <span class="secret-icon">💫</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"I prayed for peace and got you."</p>
+        </div>
+      </div>
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="secret-front">
+          <span class="secret-icon">🌺</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"You are my favourite chapter of life."</p>
+        </div>
+      </div>
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="secret-front">
+          <span class="secret-icon">✨</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"Loving you feels like home."</p>
+        </div>
+      </div>
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="secret-front">
+          <span class="secret-icon">🕊️</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"With you, silence is its own love language."</p>
+        </div>
+      </div>
+
+      <div class="secret-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="secret-front">
+          <span class="secret-icon">🌙</span>
+          <p>Hover to unlock my feelings</p>
+        </div>
+        <div class="secret-back">
+          <p>"Every night ends better knowing you exist."</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Floating letters -->
+    <div class="floating-letters" id="floatingLetters"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 6 — CINEMATIC FINALE
+  ══════════════════════════════════════ -->
+  <section id="finale">
+    <div class="finale-particles" id="finaleParticles"></div>
+    <div class="lanterns" id="lanterns"></div>
+
+    <div class="finale-content">
+      <div class="finale-quote" data-aos="fade-up">
+        <p class="finale-line" id="finaleLine1"></p>
+        <p class="finale-line" id="finaleLine2"></p>
+        <p class="finale-line" id="finaleLine3"></p>
+        <p class="finale-line" id="finaleLine4"></p>
+      </div>
+
+      <div class="particle-heart-wrap" id="particleHeart">
+        <!-- Particle heart rendered by JS -->
+      </div>
+
+      <div class="finale-closing" data-aos="fade-up" data-aos-delay="600">
+        <div class="ring-icons">💍 ♥ 💍</div>
+        <h1 class="forever-text" id="foreverText">Forever starts with us.</h1>
+        <p class="finale-date">6 April 2025 → Eternity</p>
+      </div>
+
+      <div class="petal-fall" id="petalFall"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
